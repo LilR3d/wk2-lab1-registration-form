@@ -13,6 +13,55 @@
         <h1>Welcome to my Registration Form</h1>
     </header>
 
+    <main>
+        <h2>Contact me form</h2>
+
+        <form action="" class="main_form" id="main-form">
+            <div class="main_form__field">
+            <label for="firstName" class="main_form__field__label">First Name:</label>
+            <input type="text" id="firstName" class="main_form__field__input" required>
+            
+            <label for="lastName" class="main_form__field__label">Last Name:</label>
+            <input type="text" id="lastName" class="main_form__field__input" required>
+
+            <label for="email" class="main_form__field__label">Email:</label>
+            <input type="email" id="email" class="main_form__field__input" required>
+
+            <label for="password" class="main_form__field__label">Password:</label>
+            <input type="password" id="password" class="main_form__field__input" minlength="6" required >
+
+            <label for="confirmPassword" class="main_form__field__label">Confirm Password:</label>
+            <input type="password" id="confirmPassword" class="main_form__field__input" minlength="6" required>
+
+            <label for="birthDate" class="main_form__field__label">Birth Date:</label>
+            <input type="date" id="birthDate" class="main_form__field__input">
+
+            <label for="interests" class="main_form__field__label">Interests:</label>
+            <select id="interests" class="main_form__field__input" multiple>
+                <option value="coding">Coding</option>
+                <option value="music">Music</option>
+                <option value="travel">Travel</option>
+                <option value="reading">Reading</option>
+                <option value="gaming">Gaming</option>
+            </select>
+            </div>
+
+            <button class="main_form__submit" type="submit">Send</button>
+        </form>
+
+        <script>
+            document.getElementById('main-form').addEventListener('submit', function(event) {
+                event.preventDefault(); // Prevent the default form submission
+
+                setTimeout(() => {
+                    window.location.href="./success.html";
+                }, 500); // Redirect after 0.5 second delay
+            });
+        </script>
+
+        <div id="output"></div>
+    </main>
+
     <!-- JavaScript -->
     <script src="./main.js"></script>
 </body>
